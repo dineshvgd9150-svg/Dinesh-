@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>My_digital _portfolio </title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!-- Portfolio HTML -->
+<header class="site-header">
+  <div class="container header-inner">
+    <h1 id="name">Dinesh D.</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#academics">Academics</a>
+      <a href="#certs">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- HERO / ABOUT -->
+  <section id="about" class="card hero">
+    <div class="hero-left">
+      <img src="https://via.placeholder.com/240x240.png?text=Your+Photo" alt="Your photo" class="profile-pic"/>
+    </div>
+    <div class="hero-right">
+      <h2>About me</h2>
+      <p class="lead">Hi — I'm <strong>Dinesh</strong>, a college student studying <em>Bachelor of Technology (B.Tech)</em> in Computer Science. I enjoy building web apps, learning algorithms, and participating in hackathons.</p>
+
+      <div class="meta-grid">
+        <div><strong>Degree:</strong> B.Tech Computer Science</div>
+        <div><strong>College:</strong> Your College Name</div>
+        <div><strong>Location:</strong> City, Country</div>
+        <div><strong>Email:</strong> <a id="email-link" href="mailto:YOUR.GMAIL@example.com">YOUR.GMAIL@example.com</a></div>
+      </div>
+
+      <h3>Key skills</h3>
+      <ul class="skills-list">
+        <li>HTML, CSS, JavaScript</li>
+        <li>React / Vue basics</li>
+        <li>Python (data structures & scripts)</li>
+        <li>Git, GitHub</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="card" id="achievements">
+    <h2>Achievements</h2>
+    <ul class="achieve-list">
+      <li>1st place — College Hackathon 2024 (Web App category)</li>
+      <li>Top 10 finalist — Inter-college coding contest</li>
+      <li>Dean's Merit List — Semester 4</li>
+    </ul>
+  </section>
+
+  <!-- ACADEMICS -->
+  <section class="card" id="academics">
+    <h2>Academics & Performance</h2>
+    <div class="academic-grid">
+      <div>
+        <strong>Current CGPA:</strong>
+        <div class="progress" data-value="78"><span class="progress-fill">78%</span></div>
+      </div>
+      <div>
+        <strong>Major Subjects (sample):</strong>
+        <ul>
+          <li>Data Structures & Algorithms</li>
+          <li>Operating Systems</li>
+          <li>Database Systems</li>
+          <li>Computer Networks</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="card" id="projects">
+    <h2>Completed Projects</h2>
+
+    <div class="projects-grid">
+      <article class="project-card">
+        <h3>Personal Portfolio Website</h3>
+        <p>A responsive single-page portfolio built using HTML/CSS/JS. Includes animations and contact form.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS</p>
+        <a class="btn" href="#" onclick="openProject('https://example.com')">View demo</a>
+      </article>
+
+      <article class="project-card">
+        <h3>Campus Event Manager</h3>
+        <p>A CRUD web app to manage college events with admin and student views.</p>
+        <p><strong>Tech:</strong> React (frontend), Firebase (auth & DB)</p>
+        <a class="btn" href="#" onclick="openProject('https://example.com')">View demo</a>
+      </article>
+
+      <article class="project-card">
+        <h3>Algorithm Visualizer</h3>
+        <p>Interactive visualizations for sorting algorithms built for teaching peers.</p>
+        <p><strong>Tech:</strong> JavaScript, Canvas</p>
+        <a class="btn" href="#" onclick="openProject('https://example.com')">View demo</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- CODING LANGUAGES -->
+  <section class="card" id="languages">
+    <h2>Coding Languages & Tools</h2>
+    <div class="chips">
+      <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>Git</span><span>SQL</span>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="card" id="certs">
+    <h2>Certifications & Digital Certificates</h2>
+    <p>Below are links to digital certificates. Replace links with your certificate URLs (Google Drive / LinkedIn / Issuing platform).</p>
+    <ul class="cert-list">
+      <li><a href="https://example.com/cert1" target="_blank" rel="noopener">Web Development Bootcamp — Certificate</a></li>
+      <li><a href="https://example.com/cert2" target="_blank" rel="noopener">Data Structures in Python — Certificate</a></li>
+      <li><a href="https://example.com/cert3" target="_blank" rel="noopener">DBMS Fundamentals — Certificate</a></li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="card" id="contact">
+    <h2>Contact me</h2>
+    <p>Have feedback or want to collaborate? Enter your email and message — clicking <em>Send</em> will open your mail client to send the message to me.</p>
+
+    <form id="contactForm" class="contact-form" onsubmit="return handleContact(event)">
+      <label>
+        Your name
+        <input type="text" id="visitorName" placeholder="e.g. Priya" required>
+      </label>
+
+      <label>
+        Your email
+        <input type="email" id="visitorEmail" placeholder="you@example.com" required>
+      </label>
+
+      <label>
+        Message
+        <textarea id="visitorMessage" rows="4" placeholder="Write your message..." required></textarea>
+      </label>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary">Send</button>
+        <button type="button" class="btn" onclick="resetForm()">Reset</button>
+      </div>
+
+      <small class="hint">Note: This opens your default mail client. Replace the recipient email in the script with your Gmail.</small>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Dinesh — Built with ❤️ • <a href="#about">Top</a></p>
+    </div>
+  </footer>
+</main>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
